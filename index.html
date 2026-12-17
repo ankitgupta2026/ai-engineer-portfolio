@@ -1,284 +1,110 @@
-﻿
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ankit Gupta | AI Engineer Portfolio</title>
-
-    <meta name="description"
-        content="Ankit Gupta - AI Engineer specializing in Python, Machine Learning, Generative AI, LLMs, RAG and AI Agents.">
-
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ankit Gupta | AI Engineer Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Ankit Gupta, a fresher AI engineer. Visitors browse skills, filter AI and machine learning projects, open case studies, view the resume and compose an email. Dark aurora look with glowing cards, similar to a developer portfolio site.">
+<meta name="description" content="Ankit Gupta — AI Engineering, Python, Machine Learning and Generative AI Portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<div id="bar"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i></div>
+<header><nav class="wrap">
+<a href="#home" class="logo">Ankit<span>.dev</span></a>
+<ul class="links" id="links">
+<li><a href="#home" class="active">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<div class="acts"><button id="theme" class="ib" aria-label="Toggle theme">☀</button><button id="menu" class="ib" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false">☰</button></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hl">
+<div class="rv">
+<div class="avail"><span class="dot"></span>Open to AI Engineering Opportunities</div>
+<h1>Hi, I’m <br><span class="gt">Ankit Gupta.</span></h1>
+<div class="role"><span id="typing" class="cur">Aspiring AI Engineer</span></div>
+<p class="d">Computer Science graduate exploring Artificial Intelligence, Machine Learning, Generative AI and intelligent automation through practical software projects.</p>
+<div class="row"><a href="#projects" class="btn pri">Explore Projects</a><a href="#resume" class="btn">View Resume</a><a href="#contact" class="btn">Contact Me</a></div>
+<div class="row soc"><a href="https://github.com/ankitgupta2026" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ankitgupta2026/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:ankitguptaa2026@gmail.com">Email</a></div>
+</div>
+<div class="term rv" aria-label="Code snippet showing focus areas">
+<div class="tb"><b></b><b></b><b></b><span>ankit.py</span></div>
+<div class="code" id="code"></div>
+<div class="chips"><span>PYTHON</span><span>RAG</span><span>ML</span><span>GEN AI</span></div>
+</div>
+</div></section>
 
-    <!-- Navigation -->
-    <header class="header">
-        <nav class="navbar container">
+<div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
 
-            <a href="#home" class="logo">
-                ANKIT<span>.</span>
-            </a>
+<section id="about" style="padding-top:60px"><div class="wrap rv">
+<div class="sh"><h2>About <span class="gt">Me</span></h2><p>My background, interests and professional goals.</p></div>
+<div class="ag">
+<div class="sp pad"><h3>Learning. Building. Improving.</h3>
+<p>I am Ankit Gupta, a B.Tech Computer Science graduate from BM Group of Institutions.</p>
+<p>I am passionate about developing AI-powered applications using Python, Machine Learning, Natural Language Processing and Generative AI.</p>
+<p>My goal is to join an innovative engineering team, strengthen my technical expertise and contribute to real-world AI products.</p>
+<a href="#contact" class="btn pri">Let’s Connect</a></div>
+<div class="sp pad"><h3>Personal Information</h3>
+<div class="ir"><small>Full Name</small><strong>Ankit Gupta</strong></div>
+<div class="ir"><small>Location</small><strong>Gurugram, India</strong></div>
+<div class="ir"><small>Qualification</small><strong>B.Tech CSE / IT</strong></div>
+<div class="ir"><small>Graduation</small><strong>2026</strong></div>
+<div class="ir"><small>Career Stage</small><strong>Fresher | Entry Level</strong></div></div>
+</div>
+<div class="stats" id="stats"></div>
+</div></section>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<section id="skills"><div class="wrap">
+<div class="sh rv"><h2>Technical <span class="gt">Skills</span></h2><p>My foundational skills and current learning areas.</p></div>
+<div class="grid3" id="sg"></div></div></section>
 
-            <a href="#contact" class="nav-btn">Let's Connect Γåù</a>
+<section id="projects"><div class="wrap">
+<div class="sh rv"><h2>Featured <span class="gt">Projects</span></h2><p>Explore my AI engineering work, project architecture and future development plans.</p></div>
+<div class="fb" id="fb">
+<button class="on" data-f="all" aria-pressed="true">All Projects</button><button data-f="completed" aria-pressed="false">Completed</button><button data-f="development" aria-pressed="false">In Development</button><button data-f="planned" aria-pressed="false">Planned</button></div>
+<div class="grid3 pg" id="pg"></div></div></section>
 
-            <button class="menu-btn" id="menuBtn"
-                aria-label="Toggle navigation">Γÿ░</button>
+<section id="education"><div class="wrap rv">
+<div class="sh"><h2>My <span class="gt">Education</span></h2><p>Academic background and qualification.</p></div>
+<div class="sp pad edu"><h3>Bachelor of Technology (B.Tech)</h3><p>Computer Science / Information Technology</p><p>BM Group of Institutions</p><div class="y">Graduation Year: 2026</div></div>
+</div></section>
 
-        </nav>
-    </header>
+<section id="resume"><div class="wrap rv">
+<div class="sh"><h2>My <span class="gt">Resume</span></h2><p>View my professional background and project experience.</p></div>
+<div class="sp rc"><h3>Ankit Gupta — AI Engineer Resume</h3>
+<p>Technical skills, education, machine learning projects and AI development experience.</p>
+<div class="row"><a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn">View Resume</a><a href="assets/resume.pdf" download="Ankit_Gupta_Resume.pdf" class="btn pri">Download Resume</a></div></div>
+</div></section>
 
-    <!-- Hero Section -->
-    <main>
-    <section class="hero container" id="home">
+<section id="contact"><div class="wrap rv">
+<div class="sh"><h2>Contact <span class="gt">Me</span></h2><p>Let’s connect for internships, jobs and AI engineering collaborations.</p></div>
+<div class="cg">
+<div class="sp pad"><h3>Get in Touch</h3>
+<div class="ci"><small>Email Address</small><a href="mailto:ankitguptaa2026@gmail.com">ankitguptaa2026@gmail.com</a></div>
+<div class="ci"><small>Location</small><strong>Gurugram, Haryana, India</strong></div>
+<div class="ci"><small>GitHub</small><a href="https://github.com/ankitgupta2026" target="_blank" rel="noopener noreferrer">github.com/ankitgupta2026</a></div>
+<div class="ci"><small>LinkedIn</small><a href="https://www.linkedin.com/in/ankitgupta2026/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ankitgupta2026</a></div>
+<button id="copy" class="btn">Copy Email Address</button></div>
+<form id="cf" class="sp pad"><h3>Send a Message</h3>
+<div class="fr"><div class="fg"><label for="name">Full Name</label><input id="name" placeholder="Your name" required></div><div class="fg"><label for="email">Email Address</label><input type="email" id="email" placeholder="Your email" required></div></div>
+<div class="fg"><label for="interest">I’m contacting you about</label><select id="interest" required><option value="">Select a topic</option><option>Job Opportunity</option><option>Internship Opportunity</option><option>AI Project Collaboration</option><option>Freelance Project</option><option>Other</option></select></div>
+<div class="fg"><label for="subject">Subject</label><input id="subject" placeholder="Message subject" required></div>
+<div class="fg"><label for="message">Message</label><textarea id="message" placeholder="Write your message here..." required></textarea></div>
+<button type="submit" class="btn pri" style="width:100%">Compose Email</button>
+<p class="note">Opens your email application. No message is sent automatically.</p><div id="fs" role="status"></div></form>
+</div></div></section>
+</main>
 
-        <div class="hero-content">
+<dialog id="modal" aria-labelledby="mtitle"><div class="mh"><h2 id="mtitle">Project Details</h2><button id="close" class="ib" aria-label="Close project details">✕</button></div><div id="mc"></div></dialog>
 
-            <p class="availability">
-                <span class="dot"></span>
-                AI ENGINEER PORTFOLIO
-            </p>
+<footer><div class="wrap fl"><div><a href="#home" class="logo">Ankit<span>.dev</span></a><p>© <span id="yr">2026</span> Ankit Gupta. All Rights Reserved.</p></div>
+<div class="fk"><a href="https://github.com/ankitgupta2026" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ankitgupta2026/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#contact">Contact</a></div></div></footer>
+<button id="top" aria-label="Back to top">↑</button>
 
-            <h1>
-                Hi, I'm <span>Ankit Gupta</span>
-                <br>
-                AI Engineer
-            </h1>
-
-            <h2>
-                Building Intelligent Solutions
-                for the Real World.
-            </h2>
-
-            <p class="hero-description">
-                I am passionate about building intelligent
-                applications using Python, Machine Learning,
-                Generative AI, Large Language Models and
-                AI Agents.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="primary-btn">
-                    View My Projects Γåù
-                </a>
-
-                <a href="#contact" class="secondary-btn">
-                    Contact Me
-                </a>
-            </div>
-
-            <div class="social-links">
-                <a href="https://github.com/ankitgupta2026"
-                   target="_blank" rel="noopener noreferrer">GitHub</a>
-
-                <a href="https://www.linkedin.com/in/ankitgupta2026/"
-                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
-
-                <a href="mailto:ankitguptaa2026gmail.com">Email</a>
-            </div>
-
-        </div>
-
-        <!-- Profile Image -->
-        <div class="hero-image">
-
-            <div class="image-glow"></div>
-
-            <div class="profile-card">
-                <img src="assets/images/profile.png"
-                     alt="Ankit Gupta - AI Engineer"
-                     onerror="this.style.display='none';
-                     this.nextElementSibling.style.display='grid';">
-
-                <div class="image-placeholder">
-                    AG
-                </div>
-            </div>
-
-            <div class="floating-card">
-                <span>Γ£ª</span>
-                AI & Innovation
-            </div>
-
-        </div>
-
-    </section>
-
-<!-- ABOUT SECTION -->
-<section class="about-section container" id="about">
-
-    <div class="section-heading">
-        <p class="section-label">GET TO KNOW ME</p>
-        <h2>About <span>Me</span></h2>
-        <p>My journey into Artificial Intelligence and Technology.</p>
-    </div>
-
-    <div class="about-grid">
-
-        <div class="about-text">
-            <h3>Passionate About Building Intelligent Solutions</h3>
-
-            <p>
-                Hello! I'm Ankit Gupta, an aspiring AI Engineer
-                passionate about Artificial Intelligence,
-                Machine Learning and Generative AI.
-            </p>
-
-            <p>
-                I am focused on developing practical AI
-                applications using Python, Large Language
-                Models, Retrieval-Augmented Generation
-                and AI Agents.
-            </p>
-
-            <p>
-                My goal is to transform real-world problems
-                into useful, intelligent and scalable
-                technology solutions.
-            </p>
-
-            <a href="#projects" class="primary-btn">
-                Explore My Work Γåù
-            </a>
-        </div>
-
-        <div class="about-details">
-
-            <div class="detail-card">
-                <span>01</span>
-                <div>
-                    <h4>Education</h4>
-                    <p>B.Tech / Your Degree</p>
-                    <small>Enter your actual university and course</small>
-                </div>
-            </div>
-
-            <div class="detail-card">
-                <span>02</span>
-                <div>
-                    <h4>Career Focus</h4>
-                    <p>AI & Generative AI Engineering</p>
-                </div>
-            </div>
-
-            <div class="detail-card">
-                <span>03</span>
-                <div>
-                    <h4>Core Interest</h4>
-                    <p>LLMs, RAG & AI Agents</p>
-                </div>
-            </div>
-
-            <div class="detail-card">
-                <span>04</span>
-                <div>
-                    <h4>Current Goal</h4>
-                    <p>Building Real-World AI Projects</p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-<!-- SKILLS SECTION -->
-<section class="skills-section container" id="skills">
-
-    <div class="section-heading">
-        <p class="section-label">MY TECHNICAL EXPERTISE</p>
-        <h2>Technical <span>Skills</span></h2>
-        <p>Technologies I am learning and using to build AI solutions.</p>
-    </div>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <div class="skill-icon">≡ƒÉì</div>
-            <h3>Programming</h3>
-            <div class="skill-tags">
-                <span>Python</span>
-                <span>SQL</span>
-                <span>OOP</span>
-                <span>DSA</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">≡ƒºá</div>
-            <h3>AI & Machine Learning</h3>
-            <div class="skill-tags">
-                <span>NumPy</span>
-                <span>Pandas</span>
-                <span>Scikit-learn</span>
-                <span>PyTorch</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">Γ£¿</div>
-            <h3>Generative AI</h3>
-            <div class="skill-tags">
-                <span>LLMs</span>
-                <span>NLP</span>
-                <span>Transformers</span>
-                <span>Prompt Engineering</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">≡ƒñû</div>
-            <h3>RAG & AI Agents</h3>
-            <div class="skill-tags">
-                <span>LangChain</span>
-                <span>LangGraph</span>
-                <span>FAISS</span>
-                <span>ChromaDB</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">ΓÜÖ∩╕Å</div>
-            <h3>Backend Development</h3>
-            <div class="skill-tags">
-                <span>FastAPI</span>
-                <span>REST APIs</span>
-                <span>PostgreSQL</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">Γÿü∩╕Å</div>
-            <h3>Tools & Cloud</h3>
-            <div class="skill-tags">
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>Docker</span>
-                <span>AWS</span>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-    </main>
-
-    <footer>
-        <p>┬⌐ 2026 Ankit Gupta. All Rights Reserved.</p>
-    </footer>
-
-    <script src="js/script.js"></script>
-
+<script src="script.js"></script>
 </body>
 </html>
