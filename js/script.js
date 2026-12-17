@@ -17,6 +17,22 @@ const projects=[
 {t:"AI Job Search Agent",i:"AGENT",s:"planned",d:"Job discovery, resume matching and personalized application email drafting.",g:["AI Agents","APIs","Tool Calling","Automation"],demo:"",code:"",p:"Searching job listings and preparing relevant applications takes time.",a:"Job Source → Filter → Resume Matching → Application Draft",f:["Job discovery using permitted sources","Resume-based matching","Location and role filtering","Email drafting with human approval"],n:"Implement permitted job discovery tools and a review workflow."},
 {t:"AI-Powered EdTech Platform",i:"EDTECH",s:"planned",d:"An AI-powered learning platform concept for AKG Study Group.",g:["LLM","RAG","FastAPI","Database","Docker"],demo:"",code:"",p:"Students need accurate study content, question practice and personalized learning support.",a:"Study Material → Retrieval → AI Tutor → Quiz Engine → Analytics",f:["AI study assistant","Notes generation","Reviewed MCQ generation","Mock tests","Student performance tracking"],n:"Start with one subject, a small knowledge base and a reviewed quiz system."},
 {t:"Product Price Estimator",i:"ML",s:"completed",d:"Machine learning application for product price prediction using regression.",g:["Python","Pandas","Regression","Streamlit"],demo:"",code:"",p:"Estimate product prices from available product attributes.",a:"Dataset → Preprocessing → Regression Model → Streamlit Interface",f:["Data preprocessing","Regression-based prediction","Interactive Streamlit interface","Streamlit Cloud deployment"],n:"Add the verified repository URL, demo URL and documented model evaluation."}];
+
+/* =========================================================
+   CERTIFICATES  (add only real, verifiable ones)
+   Example:
+   {t:"Machine Learning Specialization", by:"Coursera", year:"2025", url:"https://..."}
+========================================================= */
+const certificates=[
+];
+/* =========================================================
+   ACHIEVEMENTS  (edit freely)
+========================================================= */
+const achievements=[
+{i:"EDU",t:"B.Tech Graduate, 2026",d:"Completed Computer Science / IT at BM Group of Institutions."},
+{i:"ML",t:"First ML app deployed",d:"Product Price Estimator, a regression model with a Streamlit interface, deployed on Streamlit Cloud."},
+{i:"AI",t:"Six-project AI roadmap",d:"Projects across NLP, RAG, AI agents and machine learning, from prototype to planned builds."}
+];
 const SL={completed:"Completed",development:"In Development",planned:"Planned"};
 const tags=a=>a.map(x=>`<span class="tag">${esc(x)}</span>`).join("");
 const GH="https://github.com/ankitgupta2026";
@@ -30,6 +46,13 @@ $("#pg").innerHTML=projects.map((p,i)=>`<article class="sp pc" data-s="${p.s}"><
 $("#mt").innerHTML=[...new Set(skills.flatMap(s=>s.g))].map(x=>`<span>${esc(x)}</span>`).join("").repeat(2);
 const count=s=>projects.filter(p=>p.s===s).length;
 $("#stats").innerHTML=[[projects.length,"Projects"],[count("completed"),"Completed"],[count("development"),"In development"],[new Set(skills.flatMap(s=>s.g)).size,"Tools & skills"]].map(([n,l])=>`<div class="stat rv"><b data-n="${n}">0</b><small>${l}</small></div>`).join("");
+
+
+/* certificates + achievements */
+if(certificates.length){$("#cg2").innerHTML=certificates.map(x=>{const u=safe(x.url);return `<article class="sp sk rv"><div class="sym">✓</div><h3>${esc(x.t)}</h3><p class="meta">${esc(x.by||"")}${x.year?" · "+esc(x.year):""}</p>${u?`<a class="cl" href="${esc(u)}" target="_blank" rel="noopener noreferrer">View credential</a>`:""}</article>`}).join("")}
+else{$("#certificates").remove();$$('a[href="#certificates"]').forEach(a=>a.parentElement.remove())}
+if(achievements.length){$("#ag2").innerHTML=achievements.map(x=>`<article class="sp sk ach rv"><div class="sym">${esc(x.i)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></article>`).join("")}
+else{$("#achievements").remove();$$('a[href="#achievements"]').forEach(a=>a.parentElement.remove())}
 
 /* hero code typing */
 const lines=[['<span class="k">class</span> <span class="f">Ankit</span>:'],['  role = <span class="st">"Aspiring AI Engineer"</span>'],['  focus = [<span class="st">"ML"</span>, <span class="st">"NLP"</span>, <span class="st">"RAG"</span>]'],['  location = <span class="st">"Gurugram, India"</span>'],[''],['  <span class="k">def</span> <span class="f">goal</span>(self):'],['    <span class="k">return</span> <span class="st">"Build real-world AI products"</span>']];
