@@ -24,6 +24,7 @@ const projects=[
    {t:"Machine Learning Specialization", by:"Coursera", year:"2025", url:"https://..."}
 ========================================================= */
 const certificates=[
+{t:"Machine Learning with scikit-learn",by:"LinkedIn Learning",year:"Dec 2026",g:["Machine Learning","Artificial Intelligence (AI)","Scikit-learn"],url:"https://lnkd.in/dzrNp4rJ"}
 ];
 /* =========================================================
    ACHIEVEMENTS  (edit freely)
@@ -49,7 +50,7 @@ $("#stats").innerHTML=[[projects.length,"Projects"],[count("completed"),"Complet
 
 
 /* certificates + achievements */
-if(certificates.length){$("#cg2").innerHTML=certificates.map(x=>{const u=safe(x.url);return `<article class="sp sk rv"><div class="sym">✓</div><h3>${esc(x.t)}</h3><p class="meta">${esc(x.by||"")}${x.year?" · "+esc(x.year):""}</p>${u?`<a class="cl" href="${esc(u)}" target="_blank" rel="noopener noreferrer">View credential</a>`:""}</article>`}).join("")}
+if(certificates.length){$("#cg2").innerHTML=certificates.map(x=>{const u=safe(x.url);return `<article class="sp sk rv"><div class="sym">✓</div><h3>${esc(x.t)}</h3><p class="meta">${esc(x.by||"")}${x.year?" · "+esc(x.year):""}</p>${x.g?`<div class="tags">${tags(x.g)}</div>`:""}${u?`<a class="cl" href="${esc(u)}" target="_blank" rel="noopener noreferrer">View credential</a>`:""}</article>`}).join("")}
 else{$("#certificates").remove();$$('a[href="#certificates"]').forEach(a=>a.parentElement.remove())}
 if(achievements.length){$("#ag2").innerHTML=achievements.map(x=>`<article class="sp sk ach rv"><div class="sym">${esc(x.i)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></article>`).join("")}
 else{$("#achievements").remove();$$('a[href="#achievements"]').forEach(a=>a.parentElement.remove())}
