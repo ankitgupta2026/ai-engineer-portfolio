@@ -132,3 +132,5 @@ footer p,.fk a{color:var(--muted);font-size:14px}.fk{display:flex;gap:20px}.fk a
 .cl{display:inline-block;margin-top:14px;color:var(--p);font-weight:700;font-size:14px}
 .cl:hover{text-decoration:underline}
 .ach p{color:var(--muted);font-size:15px}
+.ov{width:100%;border-collapse:collapse;font-size:14px}.ov th,.ov td{padding:8px 10px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}.ov th{color:var(--text);width:34%;font-weight:600}.ov td{color:var(--muted)}
+.flow{display:flex;flex-direction:column}.fs{position:relative;border:1px solid var(--bd);background:var(--surf);border-radius:10px;padding:10px 14px;text-align:center}.fs+.fs{margin-top:22px}.fs+.fs::before{content:"↓";position:absolute;top:-22px;left:50%;transform:translateX(-50%);color:var(--p);font-weight:700}.fs b{display:block;color:var(--text);font-size:14px}.fs span{color:var(--muted);font-size:13px}
