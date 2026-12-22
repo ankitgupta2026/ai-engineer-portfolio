@@ -4,15 +4,20 @@ const esc=v=>String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"
 const safe=v=>{try{const u=new URL(v);return u.protocol==="https:"?u.href:""}catch{return""}};
 const EMAIL="ankitguptaa2026@gmail.com";
 const skills=[
-{i:"</>",t:"Programming",g:["Python","HTML","CSS","JavaScript"]},
-{i:"ML",t:"Machine Learning",g:["Scikit-learn","Pandas","NumPy","Regression"]},
-{i:"NLP",t:"Natural Language Processing",g:["TF-IDF","Cosine Similarity","Text Processing"]},
-{i:"AI",t:"Generative AI · Learning",g:["LLMs","RAG","Embeddings","LangChain"]},
-{i:"API",t:"Backend · Learning",g:["REST API","JSON","FastAPI","SQL"]},
-{i:"Git",t:"Developer Tools",g:["Git","GitHub","VS Code","Colab","Streamlit"]}];
+{i:"</>",t:"Programming",g:["Python","SQL","C++ Basics"]},
+{i:"AI",t:"Generative AI",g:["LLMs","Gemini API","RAG","Prompt Engineering"]},
+{i:"NLP",t:"NLP",g:["TF-IDF","Cosine Similarity","Text Preprocessing","Semantic Embeddings"]},
+{i:"IR",t:"Information Retrieval",g:["FAISS","BM25","RRF","Hybrid Search","Chunking","Cross-Encoder Reranking"]},
+{i:"ML",t:"Machine Learning",g:["Scikit-learn","Linear Regression","Data Preprocessing","Feature Engineering","Model Evaluation"]},
+{i:"LIB",t:"Libraries",g:["Pandas","NumPy","Sentence Transformers","PyPDF"]},
+{i:"Git",t:"Development & Deployment",g:["Streamlit","REST API Fundamentals","Git","GitHub","Streamlit Cloud"]},
+{i:"NEW",t:"Currently Learning",g:["FastAPI","Docker","LangChain","LangGraph","Agentic AI"]}];
 const projects=[
-{t:"AI Resume Analyzer",i:"NLP",s:"development",d:"Resume analysis, job description matching and missing skill detection.",g:["Python","NLP","Scikit-learn","TF-IDF"],demo:"",code:"",p:"Job seekers need to identify gaps between their resume and job requirements.",a:"Resume Text → Preprocessing → TF-IDF → Cosine Similarity → Match Report",f:["Text similarity prototype","Resume and job description comparison","Missing keyword detection","PDF extraction and web interface under development"],n:"Complete the Streamlit interface and evaluate the similarity results."},
-{t:"RAG-Based PDF Chatbot",i:"RAG",s:"planned",d:"A document question-answering chatbot using retrieval-augmented generation.",g:["LLM","LangChain","FAISS","Embeddings"],demo:"",code:"",p:"Long PDF documents are difficult to search and understand manually.",a:"PDF Upload → Chunking → Embeddings → FAISS → LLM Response",f:["PDF document upload","Semantic document search","Document-grounded answers","Source references"],n:"Implement the retrieval pipeline and validate responses on sample documents."},
+{t:"AI Resume Analyzer",i:"NLP",s:"completed",d:"NLP-based web app that analyzes resumes against job descriptions using TF-IDF, cosine similarity and skill gap analysis.",g:["Python","Streamlit","Scikit-learn","NLP","PDF Processing","Git","GitHub"],demo:"https://ai-resume-analyzer-lgxbprlskkmmzfnddoexyl.streamlit.app/",code:"https://github.com/ankitgupta2026/ai-resume-analyzer",p:"Comparing a resume with job requirements manually is slow, and candidates struggle to see which skills they are missing.",
+meta:[["Project name","AI Resume Analyzer"],["Domain","Artificial Intelligence / NLP"],["Solution","Automated text and skill analysis"],["Input","Resume PDF + Job Description"],["Output","Similarity score, skill coverage, recommendations"],["Algorithm","TF-IDF + Cosine Similarity"],["Skill extraction","Regex and predefined skill database"],["Frontend","Streamlit"],["Backend","Python"],["Testing","Pytest"],["Deployment","Streamlit Community Cloud"]],
+layers:[["User Interface","Streamlit · Resume PDF · Job Description"],["Text Processing Layer","PyPDF + Text Cleaning"],["NLP Engine","TF-IDF · Cosine Similarity"],["Skill Engine","Regex · Set Operations"],["Recommendation Engine","Rule-based suggestions"],["Analysis Dashboard","Scores · Skill gaps · Downloadable report"]],
+a:"Resume PDF → Text Processing → TF-IDF + Cosine Similarity → Skill Engine → Recommendations → Dashboard",f:["PDF resume upload","Resume and job description comparison","Text similarity score using TF-IDF and cosine similarity","Matching skills detection and missing skills identification","Regex-based technical skill identification with skill coverage calculation","Personalized, rule-based recommendations","Modular Python architecture with an interactive Streamlit dashboard","Downloadable analysis reports","Automated unit tests using Pytest","Deployed on Streamlit Community Cloud"],n:"Collect feedback from users and keep improving the recommendations."},
+{t:"AI Document Intelligence",i:"RAG",s:"completed",d:"An advanced AI-powered document assistant that lets users upload multiple PDFs and ask natural language questions, built with hybrid RAG, Cross-Encoder reranking and Gemini.",g:["Python","Gemini API","FAISS","BM25","Sentence Transformers","Streamlit"],demo:"https://ankit-ai-document-intelligence.streamlit.app/",code:"https://github.com/ankitgupta2026/ai-rag-pdf-chatbot",p:"Long PDF documents are difficult to search and understand manually, especially across multiple files.",a:"PDF Upload → Text Processing → FAISS Semantic Search + BM25 Keyword Retrieval → Cross-Encoder Reranking → Gemini LLM → Answer",f:["Upload multiple PDF documents","Ask questions in natural language","Semantic embeddings with FAISS vector search","BM25 keyword retrieval with Reciprocal Rank Fusion","Cross-Encoder reranking of retrieved results","Context-grounded Gemini answers with page-level source references and conversational context","API configuration secured with Streamlit Secrets and environment variables"],n:"Gather feedback and keep improving retrieval quality."},
 {t:"AI Customer Support Assistant",i:"BOT",s:"planned",d:"AI-powered customer support based on verified product and company information.",g:["Gen AI","FastAPI","RAG","SQL"],demo:"",code:"",p:"Businesses spend significant time answering repetitive customer queries.",a:"Customer Query → Knowledge Retrieval → LLM → Response or Escalation",f:["Automated FAQ assistance","Product information retrieval","Knowledge base integration","Human escalation for unsupported questions"],n:"Build a curated knowledge base and FastAPI prototype."},
 {t:"AI Job Search Agent",i:"AGENT",s:"planned",d:"Job discovery, resume matching and personalized application email drafting.",g:["AI Agents","APIs","Tool Calling","Automation"],demo:"",code:"",p:"Searching job listings and preparing relevant applications takes time.",a:"Job Source → Filter → Resume Matching → Application Draft",f:["Job discovery using permitted sources","Resume-based matching","Location and role filtering","Email drafting with human approval"],n:"Implement permitted job discovery tools and a review workflow."},
 {t:"AI-Powered EdTech Platform",i:"EDTECH",s:"planned",d:"An AI-powered learning platform concept for AKG Study Group.",g:["LLM","RAG","FastAPI","Database","Docker"],demo:"",code:"",p:"Students need accurate study content, question practice and personalized learning support.",a:"Study Material → Retrieval → AI Tutor → Quiz Engine → Analytics",f:["AI study assistant","Notes generation","Reviewed MCQ generation","Mock tests","Student performance tracking"],n:"Start with one subject, a small knowledge base and a reviewed quiz system."},
@@ -30,9 +35,9 @@ const certificates=[
    ACHIEVEMENTS  (edit freely)
 ========================================================= */
 const achievements=[
-{i:"EDU",t:"B.Tech Graduate, 2026",d:"Completed Computer Science / IT at BM Group of Institutions."},
-{i:"ML",t:"First ML app deployed",d:"Product Price Estimator, a regression model with a Streamlit interface, deployed on Streamlit Cloud."},
-{i:"AI",t:"Six-project AI roadmap",d:"Projects across NLP, RAG, AI agents and machine learning, from prototype to planned builds."}
+{i:"EDU",t:"B.Tech, CGPA 8.67/10",d:"Computer Science & Engineering at BM Group of Institutions, 2022 – 2026."},
+{i:"3",t:"Three end-to-end AI/ML projects",d:"AI Document Intelligence, AI Resume Analyzer and Product Price Prediction System, with documented GitHub repositories."},
+{i:"WEB",t:"Portfolio on GitHub Pages",d:"Published a personal AI Engineer portfolio using GitHub Pages."}
 ];
 const SL={completed:"Completed",development:"In Development",planned:"Planned"};
 const tags=a=>a.map(x=>`<span class="tag">${esc(x)}</span>`).join("");
@@ -77,7 +82,7 @@ $$(".pc").forEach(c=>{c.hidden=!(b.dataset.f==="all"||c.dataset.s===b.dataset.f)
 const modal=$("#modal");
 $$(".det,.open").forEach(b=>b.addEventListener("click",()=>{const p=projects[+b.dataset.i];
 $("#mtitle").textContent=p.t;
-$("#mc").innerHTML=`<span class="st ${p.s}">${SL[p.s]}</span><h3>Problem Statement</h3><p>${esc(p.p)}</p><h3>System Architecture</h3><p>${esc(p.a)}</p><h3>Technologies</h3><div class="tags">${tags(p.g)}</div><h3>Project Features</h3><ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><h3>Next Steps</h3><p>${esc(p.n)}</p><div class="pbt">${link(p.demo,"Live Demo","pri")}${link(p.code,"View Code","")}</div>`;
+$("#mc").innerHTML=`<span class="st ${p.s}">${SL[p.s]}</span><h3>Problem Statement</h3><p>${esc(p.p)}</p>${p.meta?`<h3>Project Overview</h3><table class="ov">${p.meta.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`).join("")}</table>`:""}<h3>System Architecture</h3>${p.layers?`<div class="flow">${p.layers.map(l=>`<div class="fs"><b>${esc(l[0])}</b><span>${esc(l[1])}</span></div>`).join("")}</div>`:`<p>${esc(p.a)}</p>`}<h3>Technologies</h3><div class="tags">${tags(p.g)}</div><h3>Project Features</h3><ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><h3>Next Steps</h3><p>${esc(p.n)}</p><div class="pbt">${link(p.demo,"Live Demo","pri")}${link(p.code,"View Code","")}</div>`;
 modal.showModal()}));
 $("#close").addEventListener("click",()=>modal.close());
 modal.addEventListener("click",e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
