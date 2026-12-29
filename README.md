@@ -1,157 +1,80 @@
-# 👨‍💻 Ankit Gupta | AI Engineer Portfolio
+# Ankit Gupta | AI Engineer Portfolio
 
-<p align="center">
-  <b>Building Intelligent AI Systems That Solve Real-World Problems.</b>
-</p>
+Personal portfolio of **Ankit Gupta**, an entry-level AI Engineer and Generative AI Engineer based in Gurugram, India. It showcases RAG, NLP and machine learning projects with live demos, case studies, skills, a certificate and a resume.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Role-Aspiring%20AI%20Engineer-8b9cff?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20GenAI-58e0c1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=for-the-badge" />
-</p>
+**Live site:** https://ankitgupta2026.github.io/ai-engineer-portfolio/
 
-## 🌐 About the Portfolio
+## Features
 
-Welcome to my personal AI Engineer portfolio!
+- Dark and light theme (follows the system, with a manual toggle)
+- Animated aurora background, code-window hero card, typing role text and tech marquee
+- Project filters (Completed, In Development, Planned) and a case study popup for every project
+- Case study with overview table and system architecture flow
+- Skills, education, certificate, achievements and resume sections
+- Contact form that opens a prefilled email draft (no server needed)
+- Responsive, keyboard accessible and respects reduced-motion settings
 
-This website showcases my technical skills, AI/ML projects, learning journey, and engineering interests.
+## Projects
 
-My goal is to build practical, scalable, and production-ready AI applications using modern technologies.
+| Project | Status | Stack |
+| --- | --- | --- |
+| AI Document Intelligence | Completed | Python, Gemini API, FAISS, BM25, Sentence Transformers, Streamlit |
+| AI Customer Support Assistant | Completed | Python, FastAPI, Gemini API, RAG, FAISS, SQLite, Docker, Streamlit |
+| AI Resume Analyzer | Completed | Python, NLP, Scikit-learn, Streamlit |
+| Product Price Estimator | Completed | Python, Pandas, Regression, Streamlit |
+| AI Research Agent | In Development | AI Agents, Python |
+| AI Job Search Agent | Planned | AI Agents, APIs, Automation |
+| AI-Powered EdTech Platform | Planned | LLM, RAG, FastAPI, Docker |
 
-## 🚀 Website Features
+## Project structure
 
-- Modern dark-themed UI
-- Fully responsive design
-- Professional hero section
-- About Me section
-- Technical skills showcase
-- Featured AI projects
-- Experience and education timeline
-- Resume download section
-- Certifications showcase
-- GitHub and LinkedIn integration
-- Contact section
-- Smooth scrolling and animations
-- SEO-friendly structure
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript |
-| Programming | Python, C++, SQL |
-| Machine Learning | Scikit-learn, NumPy, Pandas |
-| Deep Learning | PyTorch, TensorFlow |
-| Generative AI | LLMs, RAG, AI Agents |
-| Backend | FastAPI, REST APIs |
-| Database | PostgreSQL, MongoDB |
-| Tools | Git, GitHub, Docker |
-
-*The technologies above represent my learning and project focus. See individual projects for implemented tools.*
-
-## 🧠 Featured Projects
-
-### 1. AI PDF Study Assistant
-- Upload and analyze PDF documents.
-- Ask questions using natural language.
-- Retrieve relevant information using RAG.
-- Generate context-aware answers.
-
-**Tech:** Python, LLMs, RAG, Vector Database.
-
-### 2. AI Research Agent
-- Research automation.
-- Structured report generation.
-- AI-powered information processing.
-
-**Tech:** Python, LLMs, AI Agents.
-
-### 3. AI Exam Preparation Platform
-- AI-powered question generation.
-- Personalized learning assistance.
-- Quiz and performance analytics.
-
-**Tech:** Python, Generative AI, SQL.
-
-### 4. Predictive Analytics System
-- Data preprocessing.
-- Machine learning model training.
-- Model evaluation and deployment.
-
-**Tech:** Python, Pandas, Scikit-learn.
-
-## 📂 Project Structure
-
-```text
-ankit-ai-portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-│
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── certificates/
-│
-├── resume/
-│   └── resume.pdf
-│
-└── README.md
+```
+portfolio/
+├── index.html      # page structure and content
+├── style.css       # styles, themes and animations
+├── script.js       # data (skills, projects, certificates) and interactions
+└── assets/
+    └── resume.pdf  # resume used by the View / Download buttons
 ```
 
-*Adjust this structure to match your actual project files.*
+## Run locally
 
-## ⚙️ Run Locally
-
-1. Clone the repository:
+No build step is needed. Open `index.html` in a browser, or serve the folder:
 
 ```bash
-git clone https://github.com/yourusername/ankit-ai-portfolio.git
+python -m http.server 8000
 ```
 
-2. Open the project folder:
+Then visit http://localhost:8000.
 
-```bash
-cd ankit-ai-portfolio
-```
+## How to update content
 
-3. Open `index.html` in your browser or use the VS Code Live Server extension.
+All editable data is at the top of `script.js`.
 
-## 🌍 Deployment
+- **Add or edit a project:** edit the `projects` array. Set `demo` and `code` to `https://` links. Empty links show a "Case Study" or "GitHub" button instead.
+- **Add a certificate:** add an entry to `certificates`. The section stays hidden while the array is empty.
 
-You can deploy this portfolio using:
+  ```js
+  {t:"Course name", by:"Issuer", year:"2026", g:["Skill"], url:"https://..."}
+  ```
 
-- GitHub Pages
-- Vercel
-- Netlify
+- **Edit skills or achievements:** edit the `skills` and `achievements` arrays.
+- **Change the resume:** replace `assets/resume.pdf` and keep the same file name.
+- **Contact details:** the email address is set in `script.js` (`EMAIL`) and in `index.html`.
 
-## 🎯 Career Objective
+## Deploy on GitHub Pages
 
-I am working towards becoming a strong AI Engineer, focusing on:
+1. Push all files (including the `assets` folder) to a GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+4. The site goes live at `https://<username>.github.io/<repository>/`.
 
-- Machine Learning Engineering
-- Deep Learning
-- Generative AI
-- Large Language Models
-- AI Agents
-- Production AI Systems
-- Software Engineering and DSA
+## Tech
 
-I am interested in internships and entry-level opportunities where I can contribute to real-world engineering projects.
+HTML, CSS and vanilla JavaScript. Fonts (Sora, DM Sans) load from Google Fonts. No frameworks or dependencies.
 
-## 📬 Connect With Me
+## Contact
 
-- **Name:** Ankit Gupta
-- **LinkedIn:** https://linkedin.com/in/yourusername
-- **GitHub:** https://github.com/yourusername
-- **Email:** your.email@example.com
-- **Portfolio:** Add your deployed website URL here.
-
----
-
-<p align="center">
-  <b>Learn. Build. Experiment. Improve.</b>
-  <br/>
-  ⭐ If you find my portfolio interesting, feel free to explore my projects!
-</p>
+- Email: ankitguptaa2026@gmail.com
+- GitHub: https://github.com/ankitgupta2026
+- LinkedIn: https://www.linkedin.com/in/ankitgupta2026/
